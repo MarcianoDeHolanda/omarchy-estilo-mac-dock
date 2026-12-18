@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "notta.estilo-mac-dock",
+  "name": "Estilo Mac Dock",
+  "version": "1.0.0",
+  "author": "MarcianoDeHolanda",
+  "description": "Replacement dock with window previews, app indicators, and minimize animations.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Dock.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.dock"
+  }
+}
