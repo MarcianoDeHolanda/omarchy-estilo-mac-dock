@@ -2,6 +2,8 @@
 
 Replacement dock with window previews, app indicators, and minimize animations.
 
+![Desktop preview of Estilo Mac Dock](preview.png)
+
 ## Install
 
 Requires Omarchy 4.6.1 or newer. Tested against Omarchy 4.6.1.
@@ -27,3 +29,7 @@ omarchy plugin remove notta.estilo-mac-dock
 ```
 
 [Estilo Mac theme](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-theme) · [MIT License](LICENSE)
+
+## Preview credit
+
+The preview wallpaper is [Snowy mountain peaks under a pink sky by Diego PH](https://unsplash.com/photos/snowy-mountain-peaks-under-pink-sky-VmRxRz0gD_s), available under the [Unsplash License](https://unsplash.com/license). The preview uses demo content.
